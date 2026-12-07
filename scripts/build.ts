@@ -1,4 +1,4 @@
-/** Bundle the wizard into dist/: index.html, main.js, CNAME. */
+/** Bundle the wizard into dist/: index.html and main.js. */
 import { spawnSync } from "node:child_process";
 import { copyFileSync, mkdirSync, rmSync } from "node:fs";
 import process from "node:process";
@@ -26,5 +26,4 @@ const bundle = spawnSync(
 if (bundle.status !== 0) process.exit(bundle.status ?? 1);
 
 copyFileSync(new URL("src/index.html", root), new URL("index.html", dist));
-copyFileSync(new URL("CNAME", root), new URL("CNAME", dist));
 console.log("built dist/");
