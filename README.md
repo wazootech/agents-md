@@ -3,7 +3,8 @@
 A static wizard that turns a few answers into an opinionated `AGENTS.md`. No
 LLM, no telemetry; the same answers always produce the same file.
 
-Live at <https://agents.wazoo.dev> once deployed.
+Live at <https://agents.wazoo.dev> once deployed. `wrangler.jsonc` configures
+the Cloudflare Worker that will replace GitHub Pages (wazootech/workspace#67).
 
 ## How it works
 
